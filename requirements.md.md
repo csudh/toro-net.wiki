@@ -20,6 +20,20 @@ AVERAGE	        |    2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
 ![group evaluation](https://user-images.githubusercontent.com/25971844/30355398-0b12fa38-97e8-11e7-9a0d-1f4fa662f831.png)
 ![group evaluation](https://user-images.githubusercontent.com/25727577/30450761-c4cd82ea-9946-11e7-81a3-ce73dc19575a.png)
 
+
+### Frontend Selection
+
+The class voted to make a section between the three frontend tools: (a) Angular, (b) VueJS, and (c) ReactJS.  
+
+Technology | 1st | 2nd | 3rd
+--- | --- | --- | --- |
+Angular | xx | xx | xx | 
+VueJS   | xx | xx | xx |
+ReactJS | xx | xx | xx |
+
+
+## Conclusion
+
 After analysis of the various development platforms and tools, we've arrived at the following tools:
 
 - Backend:
