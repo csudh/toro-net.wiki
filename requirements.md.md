@@ -6,6 +6,19 @@
 ![group evaluation](https://user-images.githubusercontent.com/31264160/30352261-e1a32506-97d3-11e7-9262-3b8bfa81de04.png)
 ![group evaluation](https://user-images.githubusercontent.com/4582375/30355067-b72ffe36-97e5-11e7-9786-5ada6d989cf6.png)
 
+Technology	|	MEAN	|	JAVA Spring	|	Python Flask	|	Python Django	|	MERN	|	Clojure
+--- | --- | --- | --- | --- | --- | ---| 
+Skills	        |	3	|	3	|	3.1	|	2	|	2	|	2
+Features   	|	4	|	4	|	3.8	|	4	|	5	|	4
+Constraints	|	2	|	5	|	3.1	|	3	|	4	|	4
+Usability   	|	3	|	0	|	2.5	|	2	|	4	|	4
+Support/Comm. | 3	|	5	|	4	|	3	|	5	|	4
+Security    	|	2	|	3	|	3	|	3	|	5	|	3
+Complexity	|	3	|	0	|	3	|	3	|	4	|	2
+AVERAGE	        |    2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
+
+![group evaluation](https://user-images.githubusercontent.com/25971844/30355398-0b12fa38-97e8-11e7-9a0d-1f4fa662f831.png)
+
 After analysis of the various development platforms and tools, we've arrived at the following tools:
 
 - Backend:
