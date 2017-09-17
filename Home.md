@@ -1,4 +1,4 @@
 Welcome to the toro-net wiki!
 
-- [Requirements](requirements.md)
-- [Coding Standards](coding-standards.md)
+- [Requirements](requirements)
+- [Coding Standards](coding-standards)
