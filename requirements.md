@@ -24,17 +24,15 @@ Security    	|	2	|	3	|	3	|	3	|	5	|	3
 Complexity	|	3	|	0	|	3	|	3	|	4	|	2
 AVERAGE	        |    2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
 
-![group evaluation](https://user-images.githubusercontent.com/25971844/30355398-0b12fa38-97e8-11e7-9a0d-1f4fa662f831.png)
-![group evaluation](https://user-images.githubusercontent.com/25727577/30450761-c4cd82ea-9946-11e7-81a3-ce73dc19575a.png)
-
 ### Frontend Team
 
+![group evaluation](https://user-images.githubusercontent.com/25971844/30355398-0b12fa38-97e8-11e7-9a0d-1f4fa662f831.png)
 
 ### Backend Team
 
+![group evaluation](https://user-images.githubusercontent.com/25727577/30450761-c4cd82ea-9946-11e7-81a3-ce73dc19575a.png)
 
 ### DeOps Team
-
 
 ### Frontend Selection
 
