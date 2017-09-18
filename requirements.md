@@ -34,9 +34,9 @@ The class voted to make a section between the three frontend tools: (a) Angular,
 
 Technology | 1st | 2nd | 3rd
 --- | --- | --- | --- |
-Angular | xx | xx | xx | 
-VueJS   | xx | xx | xx |
-ReactJS | xx | xx | xx |
+Angular | 9 | 13 | 5 | 
+VueJS   | 15 | 8 | 6 |
+ReactJS | 5 | 6 | 16 |
 
 
 ## Conclusion
