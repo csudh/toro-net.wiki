@@ -32,12 +32,13 @@ AVERAGE	        |    2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
 
 The class voted to make a section between the three frontend tools: (a) Angular, (b) VueJS, and (c) ReactJS.  
 
-Technology | 1st | 2nd | 3rd
---- | --- | --- | --- |
-Angular | 9 | 13 | 5 | 
-VueJS   | 15 | 8 | 6 |
-ReactJS | 5 | 6 | 16 |
+Technology | 1st | 2nd | 3rd | Total |
+--- | --- | --- | --- | --- |
+Angular | 9 | 13 | 5 | 58 |
+VueJS   | 15 | 8 | 6 | 67 |
+ReactJS | 5 | 6 | 16 | 43 |
 
+Total is counted as 1st place gets 3 points, 2nd place gets 2 points, and 3rd place gets 1 point.
 
 ## Conclusion
 
