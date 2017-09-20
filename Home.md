@@ -1,5 +1,6 @@
 Welcome to the toro-net wiki!
 
-- [Requirements](requirements)
+- [Non-Functional Requirements](non-functional requirements)
+- [Functional Requirements] (functional requirements)
 - [Coding Standards](coding-standards)
 - [Testing Standards](testing-standards)
