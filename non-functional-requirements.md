@@ -5,7 +5,7 @@
 
 ### Requirements Team
 
-Technology | MEAN |	Java/Spring Boot | Python/Flask |	Python/Django |	MERN | Clojure
+Technology | MEAN | Java/Spring Boot | Python Flask | Python Django | MERN | Clojure
 --- | --- | --- | --- | --- | --- | ---|
 Skills | 3.8 | 3.8 | 1.7 | 1.8 | 3.8 | 1.5
 Features | 4.4 | 3.8 | 3.7 | 3.3 | 4.8 | 3.0
