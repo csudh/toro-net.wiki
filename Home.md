@@ -1,6 +1,11 @@
 Welcome to the toro-net wiki!
 
-- [Non-Functional Requirements](non-functional-requirements)
-- [Functional Requirements](functional-requirements)
-- [Coding Standards](coding-standards)
-- [Testing Standards](testing-standards)
+- Architecture
+- Requirements
+  - [Non-Functional Requirements](non-functional-requirements)
+  - [Functional Requirements](functional-requirements)
+- Validation and Verification
+  - [Testing Standards](testing-standards)
+- Software Development
+  - [Coding Standards](coding-standards)
+  - [Source Code Management](source-code-management)
