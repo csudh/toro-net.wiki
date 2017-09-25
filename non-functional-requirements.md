@@ -19,8 +19,32 @@ Average | 4.2 | 3.5 | 3.4 | 3.4 | 4.0 | 2.5
 Python Flask/Django and Clojure is less skill than MEAN and MERN. Spring boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. Angular/React actually is the similar front-end web app framework, but react is easier to use due to its powerful library.
 
 ### Architecture Team
+Technology | MEAN | Java/Spring Boot | Python Django | MERN | Clojure 
+---------- | ---- | ---------------- | ------------- | ---- | -------
+Skills     | 3.3  | 3.3              | 1.8           | 3.8  | 0.8
+Features   | 4.5  | 2.5              | 2.5           | 5.0  | 1.8 
+Constraints| 4.3  | 2.3              | 2.3           | 4.3  | 1.5 
+Usability  | 4.0  | 2.8              | 2.3           | 4.0  | 1.5 
+Support    | 4.3  | 2.5              | 2.5           | 5.0  | 1.8 
+Security   | 3.5  | 2.8              | 2.8           | 3.5  | 2.3 
+Complexity | 3.3  | 2.3              | 2.0           | 3.8  | 3.0 
+Average    | 3.9  | 2.6              | 2.3           | 4.2  | 1.8
+ * _Key: 0 = worst, 5 = best_
 
-![group evaluation](https://user-images.githubusercontent.com/4582375/30355067-b72ffe36-97e5-11e7-9786-5ada6d989cf6.png)
+#### Comments
+Technology       | Comment
+---------------- | -------
+MEAN  | Popular stack, lots of support, 100% JS, AngularJS is hard to learn, for that reason the stack is complex, and JS security is simply par
+Java / Spring Boot | Compatible with engineering talent, less features than JS stacks bc less popular, makes the fundamentals as easy to build as a JS framework, security is better than JS, more enterprise, less support bc less popular.  Better for RDBMSs rather than NoSQL.
+Python / Django    | Waning in popularity, fairly mature, Python is not immediately compatible with engineering talent but it’s easy to learn, features are extensive but nowhere near the JS and Java offerings. 
+MERN               | Most popular, considering React’s dominance in the current industry, provides most features, least constraints, best usability, and moderate relative complexity. Security is okay.
+Clojure            | Least popular by a long shot, requires engineers to learn a completely new paradigm, though it’s likely a wise investment over time. As such, constraints are greatest with Clojure, support is worst. Complexity is actually low once engineers learn the paradigm. Security is probably best considering code is written purely. 
+
+#### Hands-on Evaluation of MERN
+As a team we attempted to construct a login page following tutorials for MERN, and MEN.  Our initial attempt was to construct a login page based upon the mern.io starter project found on GitHub.  Our attempt to adapt this project by adding a login page was difficult.  The initial learning curve in understanding the pre-built React frontend framework was steep, and we ultimately failed to create a login feature with this starting project.  For our second attempt, we utilized a starter project using only Mongo, Express, and Node.  This project was more developed than our first project, and was simpler to adapt to our needs.  With this starting project, we were able to set up 3rd party login support for Facebook, Google, GitHub, and LinkedIn within 2 hours.
+
+#### Document/Code Management Evaluation
+Since everyone in class is an engineer, we propose using source-controlled documentation within our main Git project because it makes management and organization much simpler and easier for everyone. 
 
 ### Testing Team
 
