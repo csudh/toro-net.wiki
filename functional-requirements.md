@@ -37,6 +37,8 @@
 
 ![](https://github.com/Felixwhwang/csc583-fall-2017/blob/master/forgetpassword.png)
 
+![forget password](https://user-images.githubusercontent.com/31264160/30791623-a2c74828-a168-11e7-8515-749464add066.png)
+
 - Application shall ask email to send reset link.
 
 - Application shall ask name and birthday follow by one security question to display user's email if user forget both.
