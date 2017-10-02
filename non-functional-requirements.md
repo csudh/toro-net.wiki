@@ -52,14 +52,16 @@ Since everyone in class is an engineer, we propose using source-controlled docum
 
 Technology	|	MEAN	|	JAVA Spring	|	Python Flask	|	Python Django	|	MERN	|	Clojure
 --- | --- | --- | --- | --- | --- | ---| 
-Skills	        |	3	|	3	|	3.1	|	2	|	2	|	2
-Features   	|	4	|	4	|	3.8	|	4	|	5	|	4
-Constraints	|	2	|	5	|	3.1	|	3	|	4	|	4
-Usability   	|	3	|	0	|	2.5	|	2	|	4	|	4
-Support/Comm. | 3	|	5	|	4	|	3	|	5	|	4
-Security    	|	2	|	3	|	3	|	3	|	5	|	3
-Complexity	|	3	|	0	|	3	|	3	|	4	|	2
-AVERAGE	        |    2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
+Skills	        |	3.00	|	3.00	|	3.10	|	2.00	|	2.00	|	2.00
+Features   	|	4.00	|	4.00	|	3.80	|	4.00	|	5.00	|	4.00
+Constraints	|	2.00	|	5.00	|	3.10	|	3.00	|	4.00	|	4.00
+Usability   	|	3.00	|	0.00	|	2.50	|	2.00	|	4.00	|	4.00
+Support/Comm.   |       3.00	|	5.00	|	4.00	|	3.00	|	5.00	|	4.00
+Security    	|	2.00	|	3.00	|	3.00	|	3.00	|	5.00	|	3.00
+Complexity	|	3.00	|	0.00	|	3.00	|	3.00	|	4.00	|	2.00
+Average	        |       2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
+
+Summary: MERN is the best choice for the single page application feature, however some effort will have to be expended to learn the MERN framework.
 
 ### Frontend Team
 
