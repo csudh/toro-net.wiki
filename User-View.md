@@ -1,5 +1,3 @@
-# User View
-
 ### Dash Board
 
 ### Card Stream
