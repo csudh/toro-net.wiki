@@ -1,6 +1,3 @@
-# Authentication
-
-
 ### Login Part
 
 ![](https://github.com/Felixwhwang/csc583-fall-2017/blob/master/Login.png)
@@ -42,21 +39,3 @@
 - Application shall ask email to send reset link.
 
 - Application shall ask name and birthday follow by one security question to display user's email if user forget both.
-
-# User View
-
-### Dash Board
-
-### Card Stream
-
-### New Post
-
-### Connectivity Graph
-
-# Admin View
-
-### Dash Board
-
-### List of User
-
-### Statistics
