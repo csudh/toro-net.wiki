@@ -3,6 +3,10 @@
 
 ## Analysis & Comparison of Development Environment
 
+### Scoring
+Each team of our Software Processes course rated seven qualities of each web development stack 
+on a scale of 0 to 5, where 0 is worst and 5 is best.  
+
 ### Requirements Team
 
 Technology | MEAN | Java Spring Boot | Python Flask | Python Django | MERN | Clojure
