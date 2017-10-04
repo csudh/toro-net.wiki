@@ -35,14 +35,13 @@ Support    | 4.3  | 2.5              | 2.5           | 5.0  | 1.8
 Security   | 3.5  | 2.8              | 2.8           | 3.5  | 2.3 
 Complexity | 3.3  | 2.3              | 2.0           | 3.8  | 3.0 
 Average    | 3.9  | 2.6              | 2.3           | 4.2  | 1.8
- * _Key: 0 = worst, 5 = best_
 
 #### Comments
 Technology       | Comment
 ---------------- | -------
 MEAN  | Popular stack, lots of support, 100% JS, AngularJS is hard to learn, for that reason the stack is complex, and JS security is simply par
-Java / Spring Boot | Compatible with engineering talent, less features than JS stacks bc less popular, makes the fundamentals as easy to build as a JS framework, security is better than JS, more enterprise, less support bc less popular.  Better for RDBMSs rather than NoSQL.
-Python / Django    | Waning in popularity, fairly mature, Python is not immediately compatible with engineering talent but it’s easy to learn, features are extensive but nowhere near the JS and Java offerings. 
+Java Spring Boot | Compatible with engineering talent, less features than JS stacks bc less popular, makes the fundamentals as easy to build as a JS framework, security is better than JS, more enterprise, less support bc less popular.  Better for RDBMSs rather than NoSQL.
+Python Django    | Waning in popularity, fairly mature, Python is not immediately compatible with engineering talent but it’s easy to learn, features are extensive but nowhere near the JS and Java offerings. 
 MERN               | Most popular, considering React’s dominance in the current industry, provides most features, least constraints, best usability, and moderate relative complexity. Security is okay.
 Clojure            | Least popular by a long shot, requires engineers to learn a completely new paradigm, though it’s likely a wise investment over time. As such, constraints are greatest with Clojure, support is worst. Complexity is actually low once engineers learn the paradigm. Security is probably best considering code is written purely. 
 
