@@ -82,7 +82,7 @@ Average | 3.82 | 3.39 | 3.25 | 4.06 | 2.47
 We are most familiar with Java, which explains the higher skill average for Java Spring Boot, but the MEAN and MERN stacks are the most popular for creating single page applications. Their popularity, as well as their large support communities, contributed to their relatively high averages, as we consider support availability to be an important non-functional requirement. Both MEAN and MERN allow for scaffolding, but MERN's performance is more efficient due to its smaller library. One distinct advantage that both MEAN and MERN have over other frameworks is that both backend and frontend frameworks are javascript-based, which may lower the learning curve and facilitate communication between the frontend and backend.
 
 #### Documentation Evaluation
-Because we will primarily be using GitHub to store our documentation, we feel that Markdown (.md) or text (.txt) are the best formats to use. Due to ease of learning, the text formatting features of Markdown as well as its popularity on GitHub, we think that Markdown is a better format to use than text.
+Because we will primarily be using GitHub to store our documentation, we feel that Markdown (.md) or text (.txt) are the best formats to use. Due to ease of learning, the text formatting features of Markdown, as well as its popularity on GitHub, we think that Markdown is a better format to use than text.
 
 ### Backend Team
 
