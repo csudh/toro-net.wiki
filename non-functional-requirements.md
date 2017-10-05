@@ -67,8 +67,22 @@ Average	        |       2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
 Summary: MERN is the best choice for the single page application feature, however some effort will have to be expended to learn the MERN framework.
 
 ### Frontend Team
+Technology | MEAN | Java Spring Boot | Python Django | MERN | Clojure
+--- | --- | --- | --- | --- | --- 
+Skills | 2.67 | 3.50 | 2.67 | 2.50 | 1.00
+Features | 3.80 | 3.80 | 3.00 | 4.30 | 3.00
+Constraints | 4.00 | 3.00 | 3.30 | 4.00 | 3.30
+Usability | 3.80 | 3.60 | 3.30 | 4.60 | 2.00
+Support / Community | 4.20 | 3.70 | 3.50 | 4.50 | 2.80 
+Security | 4.50 | 3.30 | 3.30 | 4.30 | 3.00
+Complexity | 3.80 | 2.80 | 3.70 | 4.20 | 2.20
+Average | 3.82 | 3.39 | 3.25 | 4.06 | 2.47
 
-![group evaluation](https://user-images.githubusercontent.com/25971844/30355398-0b12fa38-97e8-11e7-9a0d-1f4fa662f831.png)
+#### Framework Evaluation
+We are most familiar with Java, which explains the higher skill average for Java Spring Boot, but the MEAN and MERN stacks are the most popular for creating single page applications. Their popularity, as well as their large support communities, contributed to their relatively high averages, as we consider support availability to be an important non-functional requirement. Both MEAN and MERN allow for scaffolding, but MERN's performance is more efficient due to its smaller library. One distinct advantage that both MEAN and MERN have over other frameworks is that both backend and frontend frameworks are javascript-based, which may lower the learning curve and facilitate communication between the frontend and backend.
+
+#### Documentation Evaluation
+Because we will primarily be using GitHub to store our documentation, we feel that Markdown (.md) or text (.txt) are the best formats to use. Due to ease of learning, the text formatting features of Markdown as well as its popularity on GitHub, we think that Markdown is a better format to use than text.
 
 ### Backend Team
 
