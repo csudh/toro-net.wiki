@@ -9,20 +9,20 @@ on a scale of 0 to 5, where 0 is worst and 5 is best.
 
 ### Requirements Team
 
-Technology | MEAN | Java Spring Boot | Python Flask | Python Django | MERN | Clojure
---- | --- | --- | --- | --- | --- | ---|
-Skills | 3.8 | 3.8 | 1.7 | 1.8 | 3.8 | 1.5
-Features | 4.4 | 3.8 | 3.7 | 3.3 | 4.8 | 3.0
-Constraints | 4.5 | 3.3 | 3.3 | 3.0 | 4.5 | 2.5
-Usability | 4.3 | 3.0 | 3.3 | 3.0 | 4.0 | 1.3
-Support | 4.5 | 3.0 | 4.0 | 4.0 | 3.3 | 2.5
-Security | 4.0 | 3.5 | 3.7 | 3.8 | 4.0 | 2.8
-Complexity | 3.6 | 4.0 | 4.3 | 4.8 | 3.4 | 4.0
-Average | 4.2 | 3.5 | 3.4 | 3.4 | 4.0 | 2.5
+Technology | MEAN | Java Spring Boot | Python Django | MERN | Clojure
+--- | --- | --- | --- | --- | ---|
+Skills | 3.8 | 3.8 | 1.8 | 3.8 | 1.5
+Features | 4.4 | 3.8 | 3.3 | 4.8 | 3.0
+Constraints | 4.5 | 3.3 | 3.0 | 4.5 | 2.5
+Usability | 4.3 | 3.0 | 3.0 | 4.0 | 1.3
+Support | 4.5 | 3.0 | 4.0 | 3.3 | 2.5
+Security | 4.0 | 3.5 | 3.8 | 4.0 | 2.8
+Complexity | 3.6 | 4.0 | 4.8 | 3.4 | 4.0
+Average | 4.2 | 3.5 | 3.4 | 4.0 | 2.5
 
 #### Summary
 
-Python Flask/Django and Clojure is less skill than MEAN and MERN. Spring Boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. Angular and React actually are the similar front-end web app framework, but react is easier to use due to its powerful library.
+Python Django and Clojure is less skill than MEAN and MERN. Spring Boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. Angular and React actually are the similar front-end web app framework, but react is easier to use due to its powerful library.
 
 ### Architecture Team
 Technology | MEAN | Java Spring Boot | Python Django | MERN | Clojure 
