@@ -20,9 +20,17 @@ Security | 4.0 | 3.5 | 3.8 | 4.0 | 2.8
 Complexity | 3.6 | 4.0 | 4.8 | 3.4 | 4.0
 Average | 4.2 | 3.5 | 3.4 | 4.0 | 2.5
 
-#### Summary
+#### Framework Evaluation
 
-Python Django and Clojure is less skill than MEAN and MERN. Spring Boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. Angular and React actually are the similar front-end web app framework, but react is easier to use due to its powerful library.
+MEAN is the best choice for our team depending on the evaluation. There are several advantages for MEAN: most used one than the others; based on components; large community; easy code integration; more powerful framework to build single-page app. Python Django and Clojure is less skill than MEAN and MERN. Spring Boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. React is easier to use due to its powerful library, but it can not create a powerful application with full-featured server side
+
+#### Hands-on Evaluation of MEAN
+
+We follow the tutorial on Youtube step by step to build our first MEAN login page. It's based on Angular components, and when we have problems, it is easy for us to go to community to find similar problems, and learn from it. We also find a useful tool Robo 3T to check data in MongoDB instead of using command line. We successfully build a MEAN login page finally. The good thing to use MEAN is there are a lot of sources and tutorials online for us when we are building a MEAN login page.
+
+#### Documentation Evaluation
+
+Our team prefers using Markdown for documentation, because it is so intuitive, and also easy to learn. The syntax is simple and straightforward. Markdown uses plain text, which isn't likely to go away any time soon. So, it is safe to write in Markdown. We expect that other people in the class can get started writing in Markdown in one sitting. 
 
 ### Architecture Team
 Technology | MEAN | Java Spring Boot | Python Django | MERN | Clojure 
