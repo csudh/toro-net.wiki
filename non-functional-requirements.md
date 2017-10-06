@@ -30,7 +30,7 @@ MEAN is the best choice for our team depending on the evaluation. There are seve
 
 #### Hands-on Evaluation of MEAN
 
-We followed a tutorial on YouTube step by step to build our first MEAN login page. What we found out it's based on Angular components, and when we had problems, it was easy for us to go to the community page and find similar problems, and learned from them. We also found a useful tool Robo 3T to check data in MongoDB instead of using command line. We successfully built a MEAN login page in the end. The good thing of using MEAN is that there are a lot of sources and tutorials online that we used when we built the MEAN login page.
+We followed a tutorial on YouTube step by step to build our first MEAN login page. What we found out it's based on Angular components, and when we had problems, it was easy for us to go to the community page and find similar problems, and learn from them. We also found a useful tool Robo 3T to check data in MongoDB instead of using command line. We successfully built a MEAN login page in the end. The good thing of using MEAN is that there are a lot of sources and tutorials online that we used when we built the MEAN login page.
 
 #### Documentation Evaluation
 
