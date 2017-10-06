@@ -9,6 +9,10 @@ on a scale of 0 to 5, where 0 is worst and 5 is best.
 
 ### Requirements Team
 
+#### Abstract
+
+The following is the requirement team evaluation criteria that used to find the a perfect framework for building toro-net system. The evaluation has a score range between 0 (the lowest) to 5 (the highest). The team has chosen MEAN as the most supported framework with an average score of (4.2). Clojure has the lowest average score with only (2.5).
+
 Technology | MEAN | Java Spring Boot | Python Django | MERN | Clojure
 --- | --- | --- | --- | --- | ---|
 Skills | 3.8 | 3.8 | 1.8 | 3.8 | 1.5
@@ -22,15 +26,19 @@ Average | 4.2 | 3.5 | 3.4 | 4.0 | 2.5
 
 #### Framework Evaluation
 
-MEAN is the best choice for our team depending on the evaluation. There are several advantages for MEAN: most used one than the others; based on components; large community; easy code integration; more powerful framework to build single-page app. Python Django and Clojure is less skill than MEAN and MERN. Spring Boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. React is easier to use due to its powerful library, but it can not create a powerful application with full-featured server side.
+MEAN is the best choice for our team depending on the evaluation. There are several advantages for MEAN: most used one than the others; based on components; large community; easy code integration; more powerful framework to build single-page app. Our team have less skills on Python Django and Clojure than on MEAN and MERN. Spring Boot has less usability and support than MEAN and MERN. We support using MongodDB to store the data in the backend. Node.js is supported to implement our application back-end in JS. ExpressJS is back-end web application framework running on top of Node.js. React is easier to use due to its powerful library, but it can not create a powerful application with full-featured server side.
 
 #### Hands-on Evaluation of MEAN
 
-We follow a tutorial on Youtube step by step to build our first MEAN login page. It's based on Angular components, and when we have problems, it is easy for us to go to community to find similar problems, and learn from it. We also find a useful tool Robo 3T to check data in MongoDB instead of using command line. We successfully build a MEAN login page finally. The good thing to use MEAN is there are a lot of sources and tutorials online for us when we are building a MEAN login page.
+We followed a tutorial on YouTube step by step to build our first MEAN login page. What we found out it's based on Angular components, and when we had problems, it was easy for us to go to the community page and find similar problems, and learned from them. We also found a useful tool Robo 3T to check data in MongoDB instead of using command line. We successfully built a MEAN login page in the end. The good thing of using MEAN is that there are a lot of sources and tutorials online that we used when we built the MEAN login page.
 
 #### Documentation Evaluation
 
-Our team prefers using Markdown for documentation, because it is so intuitive, and also easy to learn. The syntax is simple and straightforward. Markdown uses plain text, which isn't likely to go away any time soon. So, it is safe to write in Markdown. We expect that other people in the class can get started writing in Markdown in one sitting. 
+Our team prefers using Markdown for documentation, because it is so intuitive, and also easy to learn. The syntax is simple and straightforward. We expect that other people in the class can get started writing in Markdown in one sitting. 
+
+#### Summary
+
+It can be clearly seen that MEAN has to most support and score in our team. This support is due to some features that MEAN has. Features such as usability and community support are two of the reasons for choosing MEAN as the most preferable framework.
 
 ### Architecture Team
 Technology | MEAN | Java Spring Boot | Python Django | MERN | Clojure 
