@@ -22,7 +22,7 @@ Average | 4.2 | 3.5 | 3.4 | 4.0 | 2.5
 
 #### Framework Evaluation
 
-MEAN is the best choice for our team depending on the evaluation. There are several advantages for MEAN: most used one than the others; based on components; large community; easy code integration; more powerful framework to build single-page app. Python Django and Clojure is less skill than MEAN and MERN. Spring Boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. React is easier to use due to its powerful library, but it can not create a powerful application with full-featured server side
+MEAN is the best choice for our team depending on the evaluation. There are several advantages for MEAN: most used one than the others; based on components; large community; easy code integration; more powerful framework to build single-page app. Python Django and Clojure is less skill than MEAN and MERN. Spring Boot is less usability and support than MEAN and MERN. MongodDB is used to our back-end application to store data as JSON. Node.js is to implement our application back-end in JS. Express is back-end web application framework running on top of Node.js. React is easier to use due to its powerful library, but it can not create a powerful application with full-featured server side.
 
 #### Hands-on Evaluation of MEAN
 
