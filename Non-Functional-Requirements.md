@@ -1,6 +1,3 @@
-
-# Non-Functional Requirements
-
 ## Analysis & Comparison of Development Environment
 
 ### Scoring
