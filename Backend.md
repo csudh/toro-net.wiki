@@ -43,6 +43,7 @@ Example:
 "code": 201,
 "message": "success"
 }
+```
 
 `406` Unacceptable
 ```json
