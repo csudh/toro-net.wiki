@@ -39,7 +39,7 @@ Example:
 ```json
 201 Created
 {
-"code" :"201",
+"code" :201,
 "message": "success"
 }
 
@@ -66,9 +66,9 @@ Example:
 
 ```json
 {
-displayName: john
-username: JohnT
-email: jtran@csudh.edu
+displayName: "john",
+username: "JohnT",
+email: "jtran@csudh.edu"
 }
 
 ```
