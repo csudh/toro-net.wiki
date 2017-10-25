@@ -4,7 +4,7 @@ Tables and Connections
 
 ## List All
 
-This method provides a listing of all users in the database.  If none exist, an empty array is returned, otherwise a `200` is returned.
+This method provides a listing of all users in the database.  If none exist, an empty array is returned, otherwise a `200`(ok) is returned.
 
 **Expects**
 - Method: `GET`
@@ -25,4 +25,50 @@ Example:
     "fullname" : "Michaels Jones"}
 ]
 ```
+## Create Single
+This method generates a record for the user in the database. Returns 201(Created) if successful, 406(Not acceptable) or 500(Internal Server Error), 507(Insufficient Storage Error) otherwise.
 
+**Expects**
+- Method: `POST`
+- Endpoint: `/register`
+
+**Provides**
+- Success or error code
+Example: 
+
+```json
+201 Created
+{
+"code" :201
+"message" : "success"
+}
+
+
+406 Unacceptable
+{
+"code": 406,
+ "message": "User Already Exists!"
+}
+```
+
+## Read Single
+
+This method provides the record of a single user. If none exists returns 204 or return 200 .
+
+**expects**
+- method : GET
+- Endpoint: /api/users/?email=<user_email>
+
+**provides**
+- The json object containing the user record.
+
+Example:
+
+```json
+{
+displayName: john
+username: JohnT
+email: jtran@csudh.edu
+}
+
+```
