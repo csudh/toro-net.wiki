@@ -40,7 +40,7 @@ Example:
 ```json
 `201` Created
 {
-"code" :201,
+"code": 201,
 "message": "success"
 }
 
@@ -54,7 +54,7 @@ Example:
 
 ## Read Single
 
-This method provides the record of a single user. If none exists returns 204 or return 200 .
+This method provides the record of a single user. If none exists returns `204` or return `200`.
 
 **Expects**
 - method : GET
