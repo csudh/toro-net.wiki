@@ -66,9 +66,9 @@ Example:
 
 ```json
 {
-displayName: "john",
-username: "JohnT",
-email: "jtran@csudh.edu"
+"displayName": "john",
+"username": "JohnT",
+"email": "jtran@csudh.edu"
 }
 
 ```
