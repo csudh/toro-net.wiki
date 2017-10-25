@@ -1,6 +1,6 @@
 Tables and Connections
 
-# `Users`
+# `/users`
 
 ## List All
 
@@ -8,7 +8,7 @@ This method provides a listing of all users in the database.  If none exist, an 
 
 **Expects**
 - Method: `GET`
-- Endpoint: `/api/users/all`
+- Endpoint: `/users/all`
 
 **Provides**
 - List of all users in the system
