@@ -39,8 +39,8 @@ Example:
 ```json
 201 Created
 {
-"code" :201
-"message" :"success"
+"code" :201,
+"message" :success
 }
 
 
