@@ -37,15 +37,15 @@ This method generates a record for the user in the database. Returns 201(Created
 - Success or error code
 Example: 
 
-```json
 `201` Created
+```json
 {
 "code": 201,
 "message": "success"
 }
 
-
 `406` Unacceptable
+```json
 {
 "code": 406,
  "message": "User Already Exists!"
@@ -65,6 +65,7 @@ This method provides the record of a single user. If none exists returns `204` o
 
 Example:
 
+`302` Found
 ```json
 {
 "displayName": "john",
