@@ -55,7 +55,7 @@ Example:
 
 ## Read Single
 
-This method provides the record of a single user. If none exists returns `204` or return `200`.
+This method provides the record of a single user. If none exists returns `204` or return `302`.
 
 **Expects**
 - method : GET
@@ -72,5 +72,33 @@ Example:
 "displayName": "john",
 "username": "JohnT",
 "email": "jtran@csudh.edu"
+}
+```
+## Update Single
+
+This method updates an existing record of a user. If none exists returns `204` or on success, returns `200`.
+
+**Expects**
+- method : POST
+- Endpoint: /api/users/update
+
+**Provides**
+- The json object for success or error message
+
+Example:
+
+`200' OK
+```json
+{
+"code": 200,
+"message": "success"
+}
+```
+
+`204` No content
+```json
+{
+"code": 204,
+ "message": "User  record doesn't exist!"
 }
 ```
