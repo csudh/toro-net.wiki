@@ -87,7 +87,7 @@ This method updates an existing record of a user. If none exists returns `204` o
 
 Example:
 
-`200' OK
+`200` OK
 ```json
 {
 "code": 200,
