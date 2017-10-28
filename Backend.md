@@ -7,6 +7,7 @@ Tables and Connections
 This method provides a listing of all users in the database.  If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
 
 **Expects**
+- Authenticated request
 - Method: `GET`
 - Endpoint: `/users/all`
 
@@ -30,6 +31,7 @@ Example:
 This method generates a record for the user in the database. Returns 201(Created) if successful, `406` (Not acceptable) or `500` (Internal Server Error), `507` (Insufficient Storage Error) otherwise.
 
 **Expects**
+- Authenticated request
 - Method: `POST`
 - Endpoint: `/register`
 
@@ -58,7 +60,8 @@ Example:
 This method provides the record of a single user. If none exists returns `204` or return `302`.
 
 **Expects**
-- method : GET
+- Authenticated request
+- Method : GET
 - Endpoint: /users/?email=<user_email>
 
 **Provides**
@@ -79,7 +82,8 @@ Example:
 This method updates an existing record of a user. If none exists returns `204` or on success, returns `200`.
 
 **Expects**
-- method : POST
+- Authenticated request (admin)
+- Method : POST
 - Endpoint: /api/users/update
 
 **Provides**
@@ -98,7 +102,7 @@ Example:
 `204` No content
 ```json
 {
-"code": 204,
+ "code": 204,
  "message": "User  record doesn't exist!"
 }
 ```
