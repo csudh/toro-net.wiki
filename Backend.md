@@ -106,3 +106,30 @@ Example:
  "message": "User  record doesn't exist!"
 }
 ```
+## Delete Single
+
+This method deletes an existing record of a user. If record does not exist then returns 204(No Content) or returns 200(OK) when successful.
+   
+**Expects**
+            Authenticated Request
+            Method: POST
+            Endpoint: /api/user/delete
+
+**Provides**
+            The JSON object for success or error message.
+
+Example:
+
+`200` OK
+{
+ "code": 200,
+ "message": "success"
+}
+`204` No content
+{
+     "code": 204,
+     "message": "User  record doesn't exist!"
+}                                      
+
+
+                
