@@ -119,13 +119,17 @@ This method deletes an existing record of a user. If record does not exist then 
             The JSON object for success or error message.
 
 Example:
-```json
+
 `200` OK
+```json
 {
  "code": 200,
  "message": "success"
 }
+```
+
 `204` No content
+```json
 {
      "code": 204,
      "message": "User  record doesn't exist!"
