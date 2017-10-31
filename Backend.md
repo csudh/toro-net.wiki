@@ -252,4 +252,41 @@ Example:
                  "message": "Post record doesn't exist!"
 }
 ```
-                
+
+## List all Posts based on keyword search
+        
+     This method provides a list of all posts that contain the keyword used for searching. If none exist, then return 204(No Content) or return 302(Found).
+        
+**Expects**
+  
+Authenticated Request
+Method: GET
+Endpoint: /posts?search=<search_text>
+
+**Provides**
+         
+The JSON object containing an array of posts.
+            
+Example:
+`302` Found
+```json
+[{
+    "title"  : "title-of-post",
+    "content": "text",
+    "username": "JohnT"
+},
+{
+    "title"  : "title-of-post",
+    "content": text/media,
+    "username": "Joe"
+
+}
+]
+```
+
+`204` No content
+```json
+{
+                 "code": 204,
+                 "message": "Post record doesn't exist!"
+}       
