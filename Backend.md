@@ -194,6 +194,7 @@ Example:
                  "code": 204,
                  "message": "Post record doesn't exist!"
 }
+```
 
 ## Update Post
 
@@ -216,6 +217,7 @@ Example:
                     "message": "success"
                 }
 ```
+
 `204` No content
 ```json
                 {
@@ -249,5 +251,5 @@ Example:
                  "code": 204,
                  "message": "Post record doesn't exist!"
 }
-
+```
                 
