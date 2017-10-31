@@ -82,12 +82,12 @@ Example:
 This method updates an existing record of a user. If none exists returns `204` or on success, returns `200`.
 
 **Expects**
-- Authenticated request (admin)
+- Authenticated request
 - Method : POST
-- Endpoint: /api/users/update
+- Endpoint: /api/users/update/?id=<user_id>
 
 **Provides**
-- The json object for success or error message
+- The json object for action successful or error message if update couldn't be performed.
 
 Example:
 
