@@ -430,3 +430,59 @@ Example:
     "username" : "alfred@csudh.com"}
 ]
 ```
+
+# `/sessions/`
+
+## Create Session
+
+This method creates a session for a given user when the user logs in. A `200` (OK) is returned on success.
+
+**Expects**
+- Authenticated request
+- Method: `POST`
+- Endpoint: `/api/sessions/create`
+
+**Provides**
+- A session id for the user which is to be added to the user's browser's cookie for later request-response exchanges.
+
+Example:
+
+REQUEST OBJECT:
+
+```json
+{
+"session": {
+ "username" : "Julia",
+ "password" : "qhegfr787hasdbj",
+}
+}
+```
+RESPONSE OBJECT:
+
+```json
+{
+  "ID": "adf4238a-882b-9ddc-4a9d-5b6758e4159e"
+}
+```
+
+## Delete Session
+ 
+This method deletes an existing session when the user logs out or upon expiry of session time. If the session Id is malformed 400 ( Bad Request) is returned, If the session Id does not exist or already expired, a 200 is still returned but no action is taken.
+
+**Expects**
+- Authenticated request
+- Method: `DELETE`
+- Endpoint: `/api/sessions/delete?id=<session_id>`
+
+**Provides**
+- A success message if session is successfully deleted or returns an error message.
+
+Example:
+
+`200` OK
+```json
+{
+ "code" : 200,
+ "message" : "Successfully deleted the session!"
+}
+```
