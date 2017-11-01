@@ -27,6 +27,60 @@ Example:
     "fullname" : "Michaels Jones"}
 ]
 ```
+
+## List partial users based on degree of friendship
+
+This method provides a listing of users in the database based on the degree of friendship for a given user.  If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
+
+**Expects**
+- Authenticated request
+- Method: `GET`
+- Endpoint: `/api/users/list?email=<user_email>&degree=6`
+
+**Provides**
+- List of all users in the system who are within the mentioned degree for a given user.
+
+Example: 
+
+```json
+[ { "id" : "123",
+    "username" : "joe",
+    "email" : "joe@mail.com",
+    "fullname" : "Joseph Jones"},
+{ "id" : "234",
+    "username" : "mike",
+    "email" : "mike@mail.com",
+    "fullname" : "Michaels Jones"}
+]
+```
+
+## List partial users based on keyword search
+
+This method provides a listing of users in the database based on a keyword that is searched on the first name and the last name of the users in the system.  If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
+
+**Expects**
+- Authenticated request
+- Method: `GET`
+- Endpoint: `/api/users/list?search=<search_text>`
+
+**Provides**
+- List of all users in the system whose first name/last name contains the keyword text.
+
+Example: 
+
+/api/users/list?search="joseph"
+```json
+[ { "id" : "123",
+    "username" : "joe",
+    "email" : "joe@mail.com",
+    "fullname" : "Joseph Jones"},
+{ "id" : "234",
+    "username" : "jjoseph",
+    "email" : "jose@mail.com",
+    "fullname" : "Jeni Joseph"}
+]
+```
+
 ## Create Single
 This method generates a record for the user in the database. Returns 201(Created) if successful, `406` (Not acceptable) or `500` (Internal Server Error), `507` (Insufficient Storage Error) otherwise.
 
@@ -59,15 +113,15 @@ RESPONSE OBJECT:
 `201` Created
 ```json
 {
-"code": 201,
-"message": "success"
+ "code": 201,
+ "message": "success"
 }
 ```
 
 `406` Unacceptable
 ```json
 {
-"code": 406,
+ "code": 406,
  "message": "User Already Exists!"
 }
 ```
@@ -79,7 +133,7 @@ This method provides the record of a single user. If none exists returns `204`(N
 **Expects**
 - Authenticated request
 - Method : `GET`
-- Endpoint: `/users/?email=<user_email>`
+- Endpoint: `/api/users/?email=<user_email>`
 
 **Provides**
 - The json object containing the user record.
@@ -89,10 +143,10 @@ Example:
 `302` Found
 ```json
 {
-"displayName": "john",
-"username": "JohnT",
-"email": "jtran@csudh.edu",
-"avatar": "image.png"
+ "displayName": "john",
+ "username": "JohnT",
+ "email": "jtran@csudh.edu",
+ "avatar": "image.png"
 }
 ```
 
@@ -113,8 +167,8 @@ Example:
 `200` OK
 ```json
 {
-"code": 200,
-"message": "success"
+ "code": 200,
+ "message": "success"
 }
 ```
 
@@ -122,7 +176,7 @@ Example:
 ```json
 {
  "code": 204,
- "message": "User  record doesn't exist!"
+ "message": "User record doesn't exist!"
 }
 ```
 ## Delete Single
@@ -130,12 +184,12 @@ Example:
 This method deletes an existing record of a user. If record does not exist then returns 204(No Content) or returns 200(OK) when successful.
    
 **Expects**
-            - Authenticated Request
-            - Method: `DELETE`
-            - Endpoint: `/api/user/delete?id=<user_id>`
+- Authenticated Request
+- Method: `DELETE`
+- Endpoint: `/api/users/delete?id=<user_id>`
 
 **Provides**
-            - The JSON object for success or error message.
+- The JSON object for success or error message.
 
 Example:
 
@@ -150,8 +204,8 @@ Example:
 `204` No content
 ```json
 {
-     "code": 204,
-     "message": "User  record doesn't exist!"
+ "code": 204,
+ "message": "User record doesn't exist!"
 } 
 ```                                     
 # `/posts/`
@@ -160,24 +214,25 @@ Example:
         
  This method generates a record for a post in the database. Returns 201(Created) if successful, 406 (Not acceptable), 500 (Internal Server Error), 507 (Insufficient Storage Error), 413 (Payload Too Large) if content exceeds limits, 415 (Unsupported Media Type) if user inserts unknown characters.  
    
-** Expects **
-            Authenticated Request
-            Method: `POST`
-            Endpoint: `/api/posts/create`
+**Expects**
+- Authenticated Request
+- Method: `POST`
+- Endpoint: `/api/posts/create`
 
-** Provides **
+**Provides**
 
-            Success if post is created or error code if there is a problem.
+- Success if post is created or error code if there is a problem.
+
 Example:
 
 REQUEST OBJECT:
 
 ```json
 {
-"username" : "user1",
-"title" : "title1",
-"content" : "text/media",
-"timestamp": "DateTime"
+ "username" : "user1",
+ "title" : "title1",
+ "content" : "text/media",
+ "timestamp": "DateTime"
 }
 ```
 
@@ -185,15 +240,15 @@ RESPONSE OBJECT:
 `201` Created
 ```json
 {
-   "code": 201,
-   "message": "success"
+ "code": 201,
+ "message": "success"
 }
 ```
 `413` Payload too large
 ```json
 {
-  "code": 413,
-  "message": "Maximum size exceeded!"
+ "code": 413,
+ "message": "Maximum size exceeded!"
 }
 ```    
 ## Read Post   
@@ -202,28 +257,28 @@ RESPONSE OBJECT:
         
 **Expects**
   
-Authenticated Request
-Method: `GET`
-Endpoint: `/posts/?postid=<posts_id>`
+- Authenticated Request
+- Method: `GET`
+- Endpoint: `/api/posts/?postid=<posts_id>`
 
 **Provides**
          
-The JSON object containing the post record.
+- The JSON object containing the post record.
             
 Example:
 `302` Found
 ```json
 {
-    "title"  : "title-of-post",
-    "content": "text",
-    "username": "JohnT"
+ "title"  : "title-of-post",
+ "content": "text",
+ "username": "JohnT"
 }
 ```
 `204` No content
 ```json
 {
-                 "code": 204,
-                 "message": "Post record doesn't exist!"
+ "code": 204,
+ "message": "Post record doesn't exist!"
 }
 ```
 
@@ -232,20 +287,20 @@ Example:
     This method updates an existing record of a post. If none exists returns 204(No Content) if success, returns 200(OK), or if not authorized 401(Unauthorized).
     
 **Expects**
-            Authenticated Request
-            Method: `POST`
-            Endpoint: `/api/posts/update/?post=<post_id>`
+- Authenticated Request
+- Method: `POST`
+- Endpoint: `/api/posts/update?post=<post_id>`
 
 **Provides**
-            The JSON object for success or error message.
+- The JSON object for success or error message.
             
 Example:
                 
 `200` OK
 ```json
 {
-  "code": 200,
-  "message": "success"
+ "code": 200,
+ "message": "success"
 }
 ```
 
@@ -261,26 +316,55 @@ Example:
     This method deletes an existing record of a post. If record does not exist then returns 204(No Content), returns 200(OK) when successful, or if not authorized 401(Unauthorized).
 
 **Expects**
-           - Authenticated Request
-           - Method: DELETE
-           - Endpoint: /api/posts/delete?id=<post_id>
+- Authenticated Request
+- Method: DELETE
+- Endpoint: /api/posts/delete?id=<post_id>
 
 **Provides**
-           - The JSON object for success or error message.
+- The JSON object for success or error message.
             
 Example:
 `200` OK
 ```json
 {
-                    "code": 200,
-                    "message": "success"
+ "code": 200,
+ "message": "success"
  }
 ```
 `204` No content
 ```json
 {
-                 "code": 204,
-                 "message": "Post record doesn't exist!"
+ "code": 204,
+ "message": "Post record doesn't exist!"
+}
+```
+## Deleting Multiple Posts
+
+This method deletes an existing record of multiple posts. If records does not exist then returns 204(No Content), returns 200(OK) when successful, or if not authorized 401(Unauthorized).
+
+**Expects**
+- Authenticated Request
+- Method: `DELETE`
+- Endpoint: `/api/posts/delete?id=1&id=2&id=3`
+
+**Provides**
+- The JSON object for success or error message.
+Example:
+
+`200` OK
+```json
+{
+ "code": 200,
+ "message": "success"
+}
+```
+
+`204` No content
+
+```json
+{
+ "code": 204,
+ "message": "Posts record doesn't exist!"
 }
 ```
 
@@ -289,37 +373,60 @@ Example:
      This method provides a list of all posts that contain the keyword used for searching. If none exist, then return 204(No Content) or return 302(Found).
         
 **Expects**
-  
-- Authenticated Request
-- Method: GET
-- Endpoint: /api/posts?search=<search_text>
+ - Authenticated Request
+ - Method: DELETE
+ - Endpoint: /api/posts/delete?id=<post_id>
 
 **Provides**
-         
-- The JSON object containing an array of posts.
+ - The JSON object for success or error message.
+            
             
 Example:
 
 `302` Found
 ```json
 [{
-    "title"  : "title-of-post",
-    "content": "text",
-    "username": "JohnT",
-    "timestamp": "10-27-2017 11:30:00AM"
+  "title"  : "title-of-post",
+  "content": "text",
+  "username": "JohnT",
+  "timestamp": "10-27-2017 11:30:00AM"
 },
-{
-    "title"  : "title-of-post",
-    "content": "text/media",
-    "username": "Joe",
-    "timestamp": "10-29-2017 11:30:00PM"
-}
+ {
+  "title"  : "title-of-post",
+  "content": "text/media",
+  "username": "Joe",
+  "timestamp": "10-29-2017 11:30:00PM"
+ }
 ]
 ```
 
 `204` No content
 ```json
 {
-                 "code": 204,
-                 "message": "Post record doesn't exist!"
-}       
+ "code": 204,
+ "message": "Post record doesn't exist!"
+}
+```
+## List partial posts based on specified range of dates.
+
+This method provides a listing of posts from the database based on the range of dates provide in the fields FROM and TO. If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
+
+**Expects**
+- Authenticated request
+- Method: `GET`
+- Endpoint: `/api/posts/list?userid=<user_id>&from=201710301200&to=201710301400`
+
+**Provides**
+- List of all posts in the system for a given user which are within the range of dates specified in FROM and TO.
+
+Example: 
+
+```json
+[ { "title" : "Hello World!",
+    "content" : "ground is shaking",
+    "username" : "joe@shmoe.com"},
+{  "title" : "Did you feel it?",
+    "content" : "earthquake 7.1!",
+    "username" : "alfred@csudh.com"}
+]
+```
