@@ -91,10 +91,11 @@ Example:
 {
 "displayName": "john",
 "username": "JohnT",
-"email": "jtran@csudh.edu"
-"avatar" : <image>
+"email": "jtran@csudh.edu",
+"avatar": "image.png"
 }
 ```
+
 ## Update Single
 
 This method updates an existing record of a user. If none exists returns `204` or on success, returns `200`.
