@@ -297,19 +297,20 @@ Example:
 - The JSON object containing an array of posts.
             
 Example:
+
 `302` Found
 ```json
 [{
     "title"  : "title-of-post",
     "content": "text",
-    "username": "JohnT"
-    "timestamp": 10-27-2017 11:30:00AM
+    "username": "JohnT",
+    "timestamp": "10-27-2017 11:30:00AM"
 },
 {
     "title"  : "title-of-post",
-    "content": text/media,
-    "username": "Joe"
-    "timestamp": 10-29-2017 11:30:00PM
+    "content": "text/media",
+    "username": "Joe",
+    "timestamp": "10-29-2017 11:30:00PM"
 }
 ]
 ```
