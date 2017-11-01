@@ -161,12 +161,12 @@ Example:
    
 ** Expects **
             Authenticated Request
-            Method: POST
-            Endpoint: /api/posts/create
+            Method: `POST`
+            Endpoint: `/api/posts/create`
 
 ** Provides **
 
-            Success or error code.
+            Success if post is created or error code if there is a problem.
 Example:
 
 REQUEST OBJECT:
@@ -201,8 +201,8 @@ RESPONSE OBJECT:
 **Expects**
   
 Authenticated Request
-Method: GET
-Endpoint: /posts/?postid=<posts_id>
+Method: `GET`
+Endpoint: `/posts/?postid=<posts_id>`
 
 **Provides**
          
@@ -231,8 +231,8 @@ Example:
     
 **Expects**
             Authenticated Request
-            Method: POST
-            Endpoint: /api/posts/update/?post=<post_id>
+            Method: `POST`
+            Endpoint: `/api/posts/update/?post=<post_id>`
 
 **Provides**
             The JSON object for success or error message.
@@ -241,30 +241,30 @@ Example:
                 
 `200` OK
 ```json
-                {
-                    "code": 200,
-                    "message": "success"
-                }
+{
+  "code": 200,
+  "message": "success"
+}
 ```
 
 `204` No content
 ```json
-                {
-                 "code": 204,
-                 "message": "Post record doesn't exist!"
-                }
+{
+ "code": 204,
+ "message": "Post record doesn't exist!"
+}
 ```         
    
 ## Delete Post
     This method deletes an existing record of a post. If record does not exist then returns 204(No Content), returns 200(OK) when successful, or if not authorized 401(Unauthorized).
 
 **Expects**
-            Authenticated Request
-            Method: DELETE
-            Endpoint: /api/posts/delete?id=<post_id>
+           - Authenticated Request
+           - Method: DELETE
+           - Endpoint: /api/posts/delete?id=<post_id>
 
 **Provides**
-            The JSON object for success or error message.
+           - The JSON object for success or error message.
             
 Example:
 `200` OK
@@ -288,13 +288,13 @@ Example:
         
 **Expects**
   
-Authenticated Request
-Method: GET
-Endpoint: /api/posts?search=<search_text>
+- Authenticated Request
+- Method: GET
+- Endpoint: /api/posts?search=<search_text>
 
 **Provides**
          
-The JSON object containing an array of posts.
+- The JSON object containing an array of posts.
             
 Example:
 `302` Found
