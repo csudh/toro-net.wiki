@@ -375,8 +375,8 @@ Example:
         
 **Expects**
  - Authenticated Request
- - Method: DELETE
- - Endpoint: /api/posts/delete/post=<post_id>
+ - Method: POST
+ - Endpoint: /api/posts/list/<keyword>
 
 **Provides**
  - The JSON object for success or error message.
