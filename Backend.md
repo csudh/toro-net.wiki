@@ -9,7 +9,7 @@ This method provides a listing of all users in the database.  If none exist, an 
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/users/all`
+- Endpoint: `/users/list/all`
 
 **Provides**
 - List of all users in the system
@@ -35,7 +35,7 @@ This method provides a listing of users in the database based on the degree of f
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/users/list/<uuid>/<degree>/[<cut_off>]`
+- Endpoint: `/users/list/<uuid>/<degree>/[<cut_off>]`
 
 **Provides**
 - List of all users in the system who are within the mentioned degree for a given user.
@@ -61,7 +61,7 @@ This method provides a listing of users in the database based on a keyword that 
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/users/list/<keyword>`
+- Endpoint: `/users/list/<keyword>`
 
 **Provides**
 - List of all users in the system whose first name/last name contains the keyword text.
@@ -87,7 +87,7 @@ This method generates a record for the user in the database. Returns `201`(Creat
 **Expects**
 - Authenticated request
 - Method: `POST`
-- Endpoint: `/api/admin/users/privilege`
+- Endpoint: `/users/register`
 
 **Provides**
 - Success or error code
@@ -134,7 +134,7 @@ This method provides the record of a single user. If none exists returns `204`(N
 **Expects**
 - Authenticated request
 - Method : `GET`
-- Endpoint: `/api/users/uuid`
+- Endpoint: `/users/uuid`
 
 **Provides**
 - The json object containing the user record.
@@ -158,7 +158,7 @@ This method updates an existing record of a user. If none exists returns `204` o
 **Expects**
 - Authenticated request
 - Method : `POST`
-- Endpoint: `/api/users/update/<uuid>`
+- Endpoint: `/users/update/<uuid>`
 
 **Provides**
 - The json object for action successful or error message if update couldn't be performed.
@@ -187,7 +187,7 @@ This method deletes an existing record of a user. If record does not exist then 
 **Expects**
 - Authenticated Request
 - Method: `DELETE`
-- Endpoint: `/api/users/delete/<uuid>`
+- Endpoint: `/users/delete/<uuid>`
 
 **Provides**
 - The JSON object for success or error message.
